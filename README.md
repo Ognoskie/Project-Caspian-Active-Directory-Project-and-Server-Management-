@@ -10,7 +10,7 @@ Lab Environment 🥽🥼
 Active Directory Configuration 🛠️⚙️
 - Domain Name: CASPNETWORKING.local
 
-- Servers: In this project I made an Active Directory Domain Contorller and another server called CASP-SVR1. I used Windows Server 2022 for both servers as my OS.
+- Servers: In this project I made an Active Directory Domain Contorller and a file server called CASP-SVR1. I used Windows Server 2022 for both servers as my OS.
 
 - Organizational Units (OUs): I modeled my OUs to take the structure of a grocery store chain. As you can see from the image below I added a few OUs as multiple different markets. I also included a Computer OU and IT Users OU.
 ![A screenshot my AD structure.](./images/Structure_of_OUs_and_Objects.png)
@@ -62,10 +62,10 @@ Screenshot of permissions being denied as the System Administrator.
 - Windows Admin Center: During this project I installed Windows Admin Center and added a server on there to manage and monitor performance of the system. I also did this in Server Management as well! The reason I incorporated this into my project is to showcase the importance in monitoring servers. This skill is useful to troulbeshoot certain errors and to indicate a possible data breach/cyber attack on your server.
 
 ![A screenshot of both servers on Server Manager.](./images/Adding_a_Server_to_Server_Manager.png)
-Screenshot of adding CASP-SVR1 to my Server Manager, giving me the ability to contorl both servers remotely.
+Screenshot of adding file server CASP-SVR1 to my Server Manager, giving me the ability to contorl both servers remotely.
 
 ![A screenshot of using Windows Admin Center to monitor the performance of CASP-SVR1.](./images/Monitoring_Server_through_Windows_Admin_Center.png)
-Screenshot of using Windows Admin Center to monitor the performance of CASP-SVR1.
+Screenshot of using Windows Admin Center to monitor the performance of file server CASP-SVR1.
 
 
 ### Video Demonstrations
