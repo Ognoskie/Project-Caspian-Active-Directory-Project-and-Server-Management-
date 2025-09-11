@@ -44,6 +44,7 @@ Screenshot of shared folder being created and shared.
 
 Second I created the Deli-Data-Redirect GPO and applied it to the Deli Market Team OU.
 ![A screenshot of shared folder GPO.](./images/GPO_for_Shared_Folder.png)
+
 Screenshot of Deli-Data-Redirect GPO.
 
 Third I edited the Deli-Data-Redirect GPO User Configuration in Folder Redirection and Document Properties.
