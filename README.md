@@ -27,13 +27,13 @@ Here is a screenshot of the Deli User I created.
 
 Security Settings GPO:
 ![A screenshot of the Password Policy settings and requirements.](./images/Security_Settings_GPO_for_Password_policy.png)
-This screeshot shows my Security Settings GPO for the Password Policy.
+This screenshot shows my Security Settings GPO for the Password Policy.
 
 ![A screenshot of the Account Lockout Policy settings and requirements.](./images/Security_Settings_GPO_for_Account_Lockout_Policy.png)
-This screeshot shows my Security Settings GPO for the Account Lockout Policy.
+This screenshot shows my Security Settings GPO for the Account Lockout Policy.
 
 ![A screenshot of the Kerberos Policy settings and requirements.](./images/Security_Settings_GPO_for_Kerberos_Authentication_Policy.png)
-This screeshot shows my Security Settings GPO for the Kerberos Authentication Policy.
+This screenshot shows my Security Settings GPO for the Kerberos Authentication Policy.
 
 Deli Shared Folder GPO:
 These are the images and steps I took to create a shared folder among the Deli Market Team at BEH.
