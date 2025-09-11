@@ -20,6 +20,7 @@ Active Directory Configuration 🛠️⚙️
 Here is a screenshot of the IT User I created.
 
 ![A screenshot of the Deli User I created.](./images/Deli_User_Object.png)
+
 Here is a screenshot of the Deli User I created.
 
 - Group Policies: For my Security Settings GPO, I configured the Password Policy, Account Lockout Policy, and Kerberos Policy. I also created a GPO called "Deli-Data-Redirect" which stores documents from the Deli Market Team into a shared folder. I also made a GPO called "Deli Mapped Drive" which creates and links a specific network drive to the users in the Deli Market.
