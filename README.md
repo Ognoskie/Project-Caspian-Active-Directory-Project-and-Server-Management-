@@ -35,13 +35,13 @@ This screeshot shows my Security Settings GPO for the Account Lockout Policy.
 This screeshot shows my Security Settings GPO for the Kerberos Authentication Policy.
 
 Deli Shared Folder GPO:
-These are the images and steps I took to create a shared folder among the Deli team at BEH.
+These are the images and steps I took to create a shared folder among the Deli Market Team at BEH.
 
 First I created the folder.
 ![A screenshot of shared folder being created and shared.](./images/Creating_Shared_Folder.png)
 Screenshot of shared folder being created and shared.
 
-Second I created the Deli-Data-Redirect GPO and applied it to the Deli team OU.
+Second I created the Deli-Data-Redirect GPO and applied it to the Deli Market Team OU.
 ![A screenshot of shared folder GPO.](./images/GPO_for_Shared_Folder.png)
 Screenshot of Deli-Data-Redirect GPO.
 
@@ -57,7 +57,7 @@ Fifth I made sure I did not have the permissions to access the shared folder for
 ![A screenshot of shared folder GPO Pt 3.](./images/Verifying_Admin_Access_is_Denied_for_Auditing_Reasons.png)
 Screenshot of permissions being denied as the System Administrator.
 
-- Windows Admin Center: During this project I installed Windows Admin Center and added a server on there to manage and monitor performance of the system. I also did this in Server Management as well! Monitoring servers is useful to troulbeshoot certain errors and to indicate a possible cyber attack on your server.
+- Windows Admin Center: During this project I installed Windows Admin Center and added a server on there to manage and monitor performance of the system. I also did this in Server Management as well! The reason I incorporated this into my project is to showcase the importance in monitoring servers. This skill is useful to troulbeshoot certain errors and to indicate a possible data breach/cyber attack on your server.
 
 ![A screenshot of both servers on Server Manager.](./images/Adding_a_Server_to_Server_Manager.png)
 Screenshot of adding CASP-SVR1 to my Server Manager, giving me the ability to contorl both servers remotely.
